@@ -22,7 +22,6 @@ namespace Octopus.Client.Serialization
                 {CommunicationStyle.None, typeof (CloudRegionEndpointResource)},
                 {CommunicationStyle.Kubernetes, typeof (KubernetesEndpointResource)},
                 {CommunicationStyle.AzureServiceFabricCluster, typeof(ServiceFabricEndpointResource)},
-                {CommunicationStyle.StepPackage, typeof(StepPackageEndpointResource)},
                 {CommunicationStyle.KubernetesTentacle, typeof(KubernetesTentacleEndpointResource)},
                 {CommunicationStyle.AwsEcsCluster, typeof(AwsEcsClusterEndpointResource) }
           };

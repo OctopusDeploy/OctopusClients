@@ -31,8 +31,6 @@ namespace Octopus.Client.Model
 
         [SupportedAccountTypes(AccountType.UsernamePassword)][ScriptConsoleSupported] Kubernetes = 9,
 
-        StepPackage = 10,
-
         [ScriptConsoleSupported] KubernetesTentacle = 11,
 
         AwsEcsCluster = 12

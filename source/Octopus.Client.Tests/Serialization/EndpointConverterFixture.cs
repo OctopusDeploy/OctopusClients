@@ -134,20 +134,6 @@ namespace Octopus.Client.Tests.Serialization
         }
 
         [Test]
-        public void StepPackage()
-        {
-            var input = new
-            {
-                CommunicationStyle = nameof(CommunicationStyle.StepPackage),
-                StepPackageVersion = "The version"
-            };
-
-            var result = Execute<StepPackageEndpointResource>(input);
-
-            result.StepPackageVersion.Should().Be(input.StepPackageVersion);
-        }
-
-        [Test]
         public void ListeningTentacle()
         {
             var input = new
