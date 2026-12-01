@@ -15,7 +15,6 @@ public class GitDependencyResource
         string? gitCredentialId = null,
         string[]? filePathFilters = null,
         string? name = null,
-        string? stepPackageInputsReferenceId = null,
         string? gitHubConnectionId = null
     )
     {
@@ -26,7 +25,6 @@ public class GitDependencyResource
         GitHubConnectionId = gitHubConnectionId;
         FilePathFilters = filePathFilters ?? Array.Empty<string>();
         Name = name ?? string.Empty;
-        StepPackageInputsReferenceId = stepPackageInputsReferenceId;
     }
 
     public string Name { get; }
@@ -36,5 +34,4 @@ public class GitDependencyResource
     public string GitCredentialType { get; }
     public string? GitCredentialId { get; }
     public string? GitHubConnectionId { get; }
-    public string? StepPackageInputsReferenceId { get; set; }
 }

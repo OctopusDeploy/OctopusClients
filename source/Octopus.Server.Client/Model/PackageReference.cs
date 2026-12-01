@@ -128,13 +128,6 @@ namespace Octopus.Client.Model
         /// </summary>
         public string Version { get; set; }
 
-        /// <summary>
-        /// This reference identifier is populated when a step package step contains a package reference
-        /// It allows us to correlate the reference within the step package inputs to this Server package reference
-        /// </summary>
-        [JsonProperty(DefaultValueHandling = DefaultValueHandling.Ignore)]
-        public string StepPackageInputsReferenceId { get; set; }
-
         [JsonProperty(ObjectCreationHandling = ObjectCreationHandling.Reuse)]
         public IDictionary<string, string> Properties { get; private set; }
 
@@ -145,8 +138,7 @@ namespace Octopus.Client.Model
         {
             return new PackageReference(name, PackageId, FeedId, AcquisitionLocation)
             {
-                Properties = new Dictionary<string, string>(Properties),
-                StepPackageInputsReferenceId = StepPackageInputsReferenceId
+                Properties = new Dictionary<string, string>(Properties)
             };
         }
     }
