@@ -146,9 +146,6 @@ namespace Octopus.Client.Model
         public bool? AllowIgnoreChannelRules { get; set; }
 
         [Writeable]
-        public bool? ExecuteDeploymentsOnEventBasedPipeline { get; set; }
-
-        [Writeable]
         public bool? CombineHealthAndSyncStatusInDashboardLiveStatus { get; set; }
 
         [Writeable]
