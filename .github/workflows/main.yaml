@@ -62,7 +62,7 @@ jobs:
 
       # Unit test reports
       - name: Windows .NET 4.6.2 unit test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Windows .Net 4.6.2 unit test results
@@ -71,7 +71,7 @@ jobs:
           fail-on-error: true
 
       - name: Windows .NET 4.8 unit test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Windows.Net 4.8 unit test results
@@ -80,7 +80,7 @@ jobs:
           fail-on-error: true
 
       - name: Windows .NET 10.0 unit test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Windows .Net 10.0 unit test results
@@ -91,7 +91,7 @@ jobs:
       # E2E test reports
 
       - name: Windows .NET 4.6.2 E2E test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Windows .NET 4.6.2 E2E test results
@@ -100,7 +100,7 @@ jobs:
           fail-on-error: true
 
       - name: Windows .NET 4.8 E2E test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Windows .NET 4.8 E2E test results
@@ -109,7 +109,7 @@ jobs:
           fail-on-error: true
 
       - name: Windows .NET 10.0 E2E test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Windows .NET 10.0 E2E test results
@@ -140,7 +140,7 @@ jobs:
         run: dotnet test --project ./source/Octopus.Client.Tests/Octopus.Client.Tests.csproj --framework net10.0 --configuration Release --report-trx --report-trx-filename Linux_net10.0_results.trx --results-directory ./TestResults
 
       - name: Linux unit test report
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         if: success() || failure()    # run this step even if previous step failed
         with:
           name: Linux unit tests results
